@@ -3,7 +3,9 @@
 ## Helpful links:
 
 [Tutorial by joeholley](https://youtu.be/aMRqPGD0_To)
+
 [Sheets API Go Quickstart](https://developers.google.com/sheets/api/quickstart/go)
+
 [Getting Started with GO](https://go.dev/doc/tutorial/getting-started)
 
 
