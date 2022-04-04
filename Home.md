@@ -11,7 +11,7 @@
 [Google TTS API Voices](https://cloud.google.com/text-to-speech/docs/voices)
 
 
-* -crange <string> : sheets column to write checksums, for detecting changes to input (default "L2")
+* -crange (string): sheets column to write checksums, for detecting changes to input (default "L2")
   -dryrun
         Make no tts API calls, record no checksums, and output no files (default true)
   -filenamecolumn string
