@@ -11,9 +11,7 @@
 [Google TTS API Voices](https://cloud.google.com/text-to-speech/docs/voices)
 
 
-`Usage:
-crange string
-        sheets column to write checksums, for detecting changes to input (default "L2")
+* -crange <string> : sheets column to write checksums, for detecting changes to input (default "L2")
   -dryrun
         Make no tts API calls, record no checksums, and output no files (default true)
   -filenamecolumn string
@@ -31,8 +29,7 @@ crange string
   -sheetname string
         which sheet in the spreadsheet (specified by ID) to read (default "Introduction")
   -voicename string
-        name of the voice used (default "en-US-Wavenet-H")`
-
+        name of the voice used (default "en-US-Wavenet-H")* 
 
 `Example Query to get cells from other sheets:
 =query({Introduction!A2:C;BundleInspection!A2:C;PackageInspection!A2:C;RollsInspection!A2:C},"Select * where Col1 is not null ")
