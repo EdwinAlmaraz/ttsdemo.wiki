@@ -28,3 +28,7 @@ Other:
 `Example Query to get cells from other sheets:
 =query({Introduction!A2:C;BundleInspection!A2:C;PackageInspection!A2:C;RollsInspection!A2:C},"Select * where Col1 is not null ")
 `
+
+`Translate cell:
+=GOOGLETRANSLATE(B2,"en","es")
+`
